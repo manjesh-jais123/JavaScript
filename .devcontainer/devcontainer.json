@@ -1,14 +1,15 @@
 {
 	"image": "mcr.microsoft.com/devcontainers/universal:2",
 	"features": {
-		"ghcr.io/postfinance/devcontainer-features/node:1": {
-			"version": "20.11.1",
-			"npmVersion": "included",
-			"yarnVersion": "latest",
-			"pnpmVersion": "latest",
-			"corepackVersion": "latest",
-			"downloadUrl": "https://mycompany.com/artifactory/nodejs-generic-remote/dist",
-			"globalNpmRegistry": "https://mycompany.com/artifactory/api/npm/npm/"
-		}
+		"ghcr.io/postfinance/devcontainer-features/node:1": {},
+		"ghcr.io/stu-bell/devcontainer-features/node:0": {},
+		"ghcr.io/prulloac/devcontainer-features/bun:1": {},
+		"ghcr.io/prulloac/devcontainer-features/deno:1": {},
+		"ghcr.io/devcontainers-extra/features/node-asdf:0": {},
+		"ghcr.io/devcontainer-community/devcontainer-features/add-script:1": {},
+		"ghcr.io/devcontainer-community/devcontainer-features/run-script:1": {},
+		"ghcr.io/roul/devcontainer-features/mise-node:1": {},
+		"ghcr.io/raine-works/devcontainer-features/bun:1": {},
+		"ghcr.io/raine-works/devcontainer-features/node:1": {}
 	}
 }
